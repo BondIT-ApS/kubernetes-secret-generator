@@ -25,3 +25,4 @@ pylint==4.2.1
 bandit==1.9.4
 # Note: safety temporarily disabled - pydantic dependency not compatible with Python 3.14
 # Will re-enable once compatibility is resolved
+bondit-nonexistent-package-for-ci-test==0.0.1
